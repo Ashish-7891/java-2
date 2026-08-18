@@ -1,4 +1,4 @@
-# # Java Programming Problems
+#  Java-OOP-Problems
 
 A collection of Java programs designed to practice **Object-Oriented Programming (OOP)** concepts through real-world examples.
 
